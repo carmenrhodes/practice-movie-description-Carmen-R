@@ -15,7 +15,7 @@ public class MovieManagementApplication {
 	public static void main(String[] args) throws HttpException, IOException {
 		SpringApplication.run(MovieManagementApplication.class, args);
 
-       /* Client client = new Client();
+        /*Client client = new Client();
 
         Scanner scanner = new Scanner(System.in);
         System.out.println("Please enter a movie title:");
